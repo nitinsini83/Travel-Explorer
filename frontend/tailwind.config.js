@@ -1,0 +1,73 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+              "on-secondary-container": "#684000",
+              "outline-variant": "#bcc9c6",
+              "surface-container-lowest": "#ffffff",
+              "secondary-fixed": "#ffddb8",
+              "inverse-on-surface": "#f0f1f2",
+              "primary": "#00685f",
+              "secondary-fixed-dim": "#ffb95f",
+              "surface-tint": "#006a61",
+              "on-primary": "#ffffff",
+              "on-primary-container": "#f4fffc",
+              "on-secondary-fixed": "#2a1700",
+              "surface-variant": "#e1e3e4",
+              "surface-container-highest": "#e1e3e4",
+              "surface-dim": "#d9dadb",
+              "on-surface": "#191c1d",
+              "on-secondary": "#ffffff",
+              "tertiary-fixed": "#ffdbce",
+              "tertiary-container": "#b05e3d",
+              "on-primary-fixed": "#00201d",
+              "on-primary-fixed-variant": "#005049",
+              "on-background": "#191c1d",
+              "error": "#ba1a1a",
+              "tertiary": "#924628",
+              "surface-container-high": "#e7e8e9",
+              "inverse-surface": "#2e3132",
+              "surface-bright": "#f8f9fa",
+              "inverse-primary": "#6bd8cb",
+              "on-error-container": "#93000a",
+              "on-tertiary-fixed-variant": "#773215",
+              "on-error": "#ffffff",
+              "error-container": "#ffdad6",
+              "primary-container": "#008378",
+              "on-tertiary-container": "#fffbff",
+              "primary-fixed-dim": "#6bd8cb",
+              "on-secondary-fixed-variant": "#653e00",
+              "surface": "#f8f9fa",
+              "primary-fixed": "#89f5e7",
+              "tertiary-fixed-dim": "#ffb59a",
+              "on-tertiary": "#ffffff",
+              "background": "#f8f9fa",
+              "outline": "#6d7a77",
+              "on-tertiary-fixed": "#370e00",
+              "secondary-container": "#fea619",
+              "surface-container": "#edeeef",
+              "surface-container-low": "#f3f4f5",
+              "secondary": "#855300",
+              "on-surface-variant": "#3d4947"
+      },
+      "borderRadius": {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+      },
+      "fontFamily": {
+              "headline": ["Plus Jakarta Sans", "sans-serif"],
+              "body": ["Inter", "sans-serif"],
+              "label": ["Inter", "sans-serif"]
+      }
+    },
+  },
+  plugins: [],
+}
