@@ -262,7 +262,7 @@ def translate():
     data = request.json
     text = data.get('text', '')
     target_lang = data.get('targetLang', 'en')
-    api_key = os.getenv("RAPIDAPI_KEY", "eb7314b4d5msh1fe58249f760293p1f0e77jsnceaa6f5bdd23")
+    api_key = os.getenv("RAPIDAPI_KEY")
 
     if not api_key: return jsonify({"error": "No RapidAPI Key"}), 500
 
@@ -288,4 +288,5 @@ def translate():
         return jsonify({"error": str(e)}), 500
 
 if __name__ == '__main__':
-    app.run(debug=True, port=8000)
+    port = int(os.getenv('PORT', '8001'))
+    app.run(debug=True, host='0.0.0.0', port=port)
